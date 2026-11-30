@@ -469,6 +469,191 @@
    "quiz": "quiz/t1129.json"
   },
   {
+   "id": "t1129c",
+   "day": "29/11/2026",
+   "title": "CBL הפרעות נשימה בשינה – המקרה של משה (איך עונים)",
+   "title_en": "Sleep CBL: the case of Moshe (how to read and answer)",
+   "course": "מערכת הנשימה",
+   "poster": "clips/t1129c/poster.jpg",
+   "clips": [
+    {
+     "n": 1,
+     "title": "פרופיל המטופל",
+     "dur": 199.7,
+     "v": {
+      "en": "clips/t1129c/c01_en.mp4",
+      "he": "clips/t1129c/c01_he.mp4"
+     },
+     "cues": [
+      {
+       "a": 1.0,
+       "b": 17.25,
+       "en": "CBL sleep: the case of Moshe · read · clue · answer.",
+       "he": "CBL שינה: המקרה של משה · לקרוא · רמז · תשובה.",
+       "sci": false
+      },
+      {
+       "a": 17.6,
+       "b": 48.78,
+       "en": "50 ♂ · wife: apneas, gasping · 'not tired' but dozed at a red light · +15 kg · BMI 36 · neck 44 cm · BP 150/95 · Friedman 4 · ESS 14.",
+       "he": "בן 50 · האישה: הפסקות נשימה · 'לא עייף' אבל נרדם ברמזור · +15 ק״ג · BMI 36 · צוואר 44 · ל״ד 150/95 · אפוורת 14.",
+       "sci": false
+      },
+      {
+       "a": 49.13,
+       "b": 74.18,
+       "en": "ESS asks about dozing, not tiredness → 14 = excessive sleepiness · drowsy driving = red flag · STOP-Bang: O, P, B, N, G = 5 (6 if wife confirms snoring) · age 50 ≠ > 50.",
+       "he": "אפוורת שואל על הירדמות, לא עייפות ← 14 = ישנוניות · נמנום בנהיגה = דגל אדום · STOP-Bang = 5 (6 עם נחירות) · גיל 50 ≠ מעל 50.",
+       "sci": false
+      },
+      {
+       "a": 74.53,
+       "b": 199.56,
+       "en": "IN SCIENCE: neck + tongue fat, BMI 36, neck 44 → narrow pharynx · abdominal fat → ↓ lung volume, ↓ traction · Pcrit near 0 / positive · effort → more negative → collapse · sleep: ↓ wake drive, ↓ genioglossus · REM atonia · ESS 14 (≤ 10 normal) = sleepy: asks about dozing · crashes × 1.5–2.5 · sleepiness predicts better than AHI · no driving while sleepy, licensing rules, document · STOP-Bang 5 (6 with snoring) · 5–8 = high risk · screening only.",
+       "he": "במדע: שומן בצוואר ובלשון ← לוע צר · שומן בטני ← ↓ נפח ריאה · Pcrit קרוב לאפס · מאמץ ← יותר שלילי ← קריסה · שינה: ↓ דחף ערות, ↓ גניוגלוסוס · REM · אפוורת 14 = ישנוניות · תאונות × 1.5–2.5 · לא לנהוג כשישנוני, לתעד · STOP-Bang 5 (6) · סינון בלבד.",
+       "sci": true
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "בדיקת השינה",
+     "dur": 198.5,
+     "v": {
+      "en": "clips/t1129c/c02_en.mp4",
+      "he": "clips/t1129c/c02_he.mp4"
+     },
+     "cues": [
+      {
+       "a": 0.18,
+       "b": 36.66,
+       "en": "Home polygraphy (type 3): flow + thermistor, chest + abdominal belts, SpO₂ · flow stops ≥ 10 s · belts keep moving, paradoxical · AHI 32.4 · lowest SpO₂ 78% · ODI 28.7.",
+       "he": "בדיקה ביתית: זרימה, רצועות, סטורציה · הזרימה נעצרת ≥ 10 שניות · הרצועות ממשיכות, הפוכות · AHI 32.4 · סטורציה מינימלית 78%.",
+       "sci": false
+      },
+      {
+       "a": 37.01,
+       "b": 67.5,
+       "en": "Belts moving = obstructive · AHI ≥ 30 = severe · home: no EEG → per recording time (REI) + misses arousal hypopneas → underestimates · hypoxic burden · repeat if negative but suspicion high.",
+       "he": "רצועות זזות = חסימתי · ≥ 30 = קשה · בבית: בלי EEG ← לפי זמן הקלטה + מפספס היפופנאות עם עוררות ← הערכת חסר.",
+       "sci": false
+      },
+      {
+       "a": 67.86,
+       "b": 198.33,
+       "en": "IN SCIENCE: apnea: flow + thermistor stop ≥ 10 s → desaturation, pulse ↑ · belts (RIP) moving, out of phase = obstructive; flat = central · AHI 32.4 = severe (≥ 30) · PSG adds EEG, EOG, chin EMG (staging, sleep time, arousals), ECG, leg EMG, video · home: denominator = recording time (REI), misses arousal hypopneas → underestimate · hypoxic burden = area under SpO₂ curve: depth + duration + frequency · predicts CV events better than AHI · nadir 78%, ODI 28.7 · night-to-night variability → repeat or PSG.",
+       "he": "במדע: אפנאה: זרימה נעצרת ≥ 10 שניות ← ירידה בסטורציה, דופק ↑ · רצועות זזות, הפוכות = חסימתי; שטוחות = מרכזי · AHI 32.4 = קשה · PSG מוסיף EEG, EOG, EMG · בבית: מכנה = זמן הקלטה, מפספס היפופנאות עם עוררות ← הערכת חסר · עומס היפוקסי = שטח מתחת לעקומה · מנבא טוב יותר · משתנה מלילה ללילה.",
+       "sci": true
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title": "CPAP וניטור מרחוק",
+     "dur": 222.9,
+     "v": {
+      "en": "clips/t1129c/c03_en.mp4",
+      "he": "clips/t1129c/c03_he.mp4"
+     },
+     "cues": [
+      {
+       "a": 0.18,
+       "b": 29.17,
+       "en": "CPAP nasal mask 10 cmH₂O · 'dry mouth, pull the mask off' · mean 3.4 h · ≥ 4 h on 15/30 nights (50%) · 3 nights unused · leak 35 L/min (threshold 24) · residual AHI 11.6.",
+       "he": "CPAP באף 10 · 'פה יבש, מוריד את המסכה' · 3.4 שעות בממוצע · ≥ 4 שעות רק ב-50% · דליפה 35 · AHI שארי 11.6.",
+       "sci": false
+      },
+      {
+       "a": 29.52,
+       "b": 55.95,
+       "en": "Mouth leak → residual AHI unreliable · fix: chin strap or oronasal mask, heated humidification, education → recheck in 2–4 weeks · still ≥ 10 → pressure or treatment-emergent CSA.",
+       "he": "דליפה מהפה ← AHI שארי לא אמין · רצועת סנטר או מסכת פה-אף, אדים, הדרכה ← בדיקה חוזרת · עדיין ≥ 10 ← לחץ או CSA.",
+       "sci": false
+      },
+      {
+       "a": 56.3,
+       "b": 222.7,
+       "en": "IN SCIENCE: CPAP = pneumatic splint > Pcrit · ERS/ESRS 2026: strong with sleepiness (ESS 14, driving) · conditional with HTN · AHI 32.4 severe · use 3.4 h, ≥ 4 h on 50% (target 70%), 3 nights none · first month predicts · leak 35 > 24 + nasal mask + dry mouth = mouth leak · residual AHI 11.6 unreliable · chin strap / oronasal mask, humidification, education → 2–4 weeks · still ≥ 10 → pressure, TECSA · alternatives by trait: airway → MAD, positional, weight (tirzepatide, bariatric), surgery · muscles → hypoglossal stimulation, AD109 · loop gain → acetazolamide, O₂ · arousal → hypnotics.",
+       "he": "במדע: CPAP = סד פנאומטי · הנחיות 2026: חזקה עם ישנוניות, מותנית עם יל״ד · שימוש 3.4 שעות, 50% (יעד 70%) · החודש הראשון מנבא · דליפה 35 > 24 + מסכת אף + פה יבש = דליפה מהפה · AHI שארי 11.6 לא אמין · רצועת סנטר / מסכת פה-אף, אדים, הדרכה · חלופות לפי אנדוטיפ: התקן לסת, תנוחה, משקל (טירזפטייד), ניתוח · גירוי עצב XII, AD109 · אצטזולאמיד, חמצן · היפנוטיים.",
+       "sci": true
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title": "מסלול א' – OHS",
+     "dur": 208.9,
+     "v": {
+      "en": "clips/t1129c/c04_en.mp4",
+      "he": "clips/t1129c/c04_he.mp4"
+     },
+     "cues": [
+      {
+       "a": 0.17,
+       "b": 29.24,
+       "en": "Venous HCO₃⁻ 30 · ABG awake: pH 7.39 · PaCO₂ 50 · PaO₂ 68 · HCO₃⁻ 30 · clue: HCO₃⁻ ≥ 27 in an obese OSA patient → check the gas.",
+       "he": "ביקרבונט ורידי 30 · גזים: pH 7.39 · PaCO₂ 50 · PaO₂ 68 · HCO₃⁻ 30 · רמז: ביקרבונט ≥ 27 ← גזים.",
+       "sci": false
+      },
+      {
+       "a": 29.59,
+       "b": 59.7,
+       "en": "Chronic respiratory acidosis, full renal compensation · OHS = BMI ≥ 30 + awake PaCO₂ ≥ 45 after excluding COPD, chest wall, neuromuscular, hypothyroidism, sedatives / opioids.",
+       "he": "חמצת נשימתית כרונית עם פיצוי מלא · OHS = BMI ≥ 30 + PaCO₂ ≥ 45 אחרי שלילת COPD, דופן, נוירומוסקולרי, תת-פעילות תריס, תרופות.",
+       "sci": false
+      },
+      {
+       "a": 60.05,
+       "b": 208.74,
+       "en": "IN SCIENCE: ↑ PaCO₂ + ↑ HCO₃⁻ + normal pH = chronic respiratory acidosis, compensated · night hypercapnia → renal HCO₃⁻ retention → blunts drive · PaO₂ 68: hypoventilation + basal atelectasis (A–a ↑) · OHS: BMI ≥ 30 + PaCO₂ ≥ 45 · exclude COPD, chest wall, neuromuscular, hypothyroidism, sedatives → spirometry, CXR, TSH · mechanics · drive (leptin) · sleep (OSA, incomplete CO₂ clearance) · REM first: diaphragm alone, lowest chemosensitivity · severe OSA → CPAP · NIV (bilevel + backup rate) if CO₂ persists, no severe OSA, acute failure · weight loss, no sedatives · recheck 1–3 months.",
+       "he": "במדע: CO₂ ↑ + ביקרבונט ↑ + pH תקין = חמצת נשימתית כרונית מפוצה · היפרקפניה לילית ← הכליה שומרת ביקרבונט ← מדכא את הדחף · PaO₂ 68 · OHS: BMI ≥ 30 + PaCO₂ ≥ 45 · לשלול COPD, דופן, נוירומוסקולרי, תת-פעילות תריס, תרופות · מכניקה · דחף (לפטין) · שינה · REM ראשון · CPAP ← NIV · משקל · בדיקה חוזרת 1–3 חודשים.",
+       "sci": true
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title": "מסלול ב' – CSA",
+     "dur": 201.3,
+     "v": {
+      "en": "clips/t1129c/c05_en.mp4",
+      "he": "clips/t1129c/c05_he.mp4"
+     },
+     "cues": [
+      {
+       "a": 0.17,
+       "b": 33.98,
+       "en": "LVEF 30% · many residual events on CPAP · flow + both belts flat together · crescendo-decrescendo between events · long cycle (~60 s) · desaturations lag.",
+       "he": "LVEF 30% · אירועים שאריים רבים · זרימה ושתי הרצועות שטוחות יחד · עלייה ודעיכה · מחזור ארוך (~60 שניות).",
+       "sci": false
+      },
+      {
+       "a": 34.33,
+       "b": 59.13,
+       "en": "Central (no effort) · Cheyne-Stokes · loop gain: chemosensitivity ↑, congestion, long circulation · first: optimize HF · then CPAP, O₂, phrenic stimulation · ASV contraindicated: LVEF ≤ 45% + central (SERVE-HF).",
+       "he": "מרכזי (אין מאמץ) · צ'יין-סטוקס · loop gain · קודם: לאזן את אי ספיקת הלב · CPAP, חמצן, גירוי פרני · ASV אסור: EF ≤ 45% (SERVE-HF).",
+       "sci": false
+      },
+      {
+       "a": 59.48,
+       "b": 176.41,
+       "en": "IN SCIENCE: flow + both belts flat = central · crescendo-decrescendo = Cheyne-Stokes · cycle ~60 s (HF) · desaturations lag · loop gain: chemosensitivity ↑ + congestion (J receptors) → hyperventilation, PaCO₂ just above threshold → overshoot → apnea · long circulation → delayed feedback · first: optimize HF (GDMT, diuretics, CRT), review drugs · then CPAP, O₂, phrenic stimulation · ASV contraindicated: LVEF ≤ 45% + central (SERVE-HF ↑ CV mortality) · Moshe EF 30% · drugs: opioids (methadone), sodium oxybate, ticagrelor (± baclofen, gabapentinoids).",
+       "he": "במדע: זרימה ושתי הרצועות שטוחות = מרכזי · צ'יין-סטוקס · מחזור ~60 שניות · loop gain: רגישות ↑ + גודש ← היפרוונטילציה ← CO₂ מעל הסף ← אפנאה · זמן זרימה ארוך · קודם: אי ספיקת לב, תרופות · CPAP, חמצן, גירוי פרני · ASV אסור ב-EF ≤ 45% (SERVE-HF) · אופיאטים (מתדון), סודיום אוקסיבט, טיקגרלור.",
+       "sci": true
+      },
+      {
+       "a": 177.36,
+       "b": 199.34,
+       "en": "Sleep removes the wake drive → CO₂ control alone · OSA = airway fails · OHS = pump fails (HCO₃⁻ clue) · CSA = controller unstable (loop gain).",
+       "he": "השינה מסירה את דחף הערות ← רק CO₂ שולט · OSA = כשל דרכי האוויר · OHS = כשל המשאבה · CSA = בקר לא יציב.",
+       "sci": false
+      }
+     ]
+    }
+   ],
+   "quiz": "quiz/t1129c.json"
+  },
+  {
    "id": "t1126",
    "day": "26/11/2026",
    "title": "ILD, IPF, HP וסרקואידוזיס – בסיפורים (הכנה)",
