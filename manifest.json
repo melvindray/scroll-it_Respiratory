@@ -501,13 +501,13 @@
       },
       {
        "a": 24.29,
-       "b": 42.63,
+       "b": 42.62,
        "en": "CTEPH: after PE, fibrotic clot · screen with V/Q scan · risk: antiphospholipid syndrome, factor VIII, splenectomy, non-O blood · treatment: endarterectomy (PEA) → balloon angioplasty (BPA) → riociguat.",
        "he": "CTEPH: אחרי תסחיף, קריש שהפך לצלקת · סריקת V/Q · סיכון: אנטיפוספוליפידים, פקטור VIII, כריתת טחול, סוג דם לא O · טיפול: אנדארטרקטומיה ← בלון ← ריוציגואט.",
        "sci": false
       },
       {
-       "a": 42.98,
+       "a": 42.97,
        "b": 234.83,
        "en": "IN SCIENCE: 5 groups, ~1% · 1 PAH: rare, pre-capillary, idiopathic / heritable / drugs / CTD (SSc) · untreated 34% at 5 y · 3 pathways: prostacyclin ↓, NO ↓, endothelin ↑ · prostanoids (epoprostenol), selexipag · PDE5i (sildenafil, tadalafil), riociguat · ERA (bosentan, ambrisentan, macitentan) · sotatercept · vasoreactivity test → < 5% responders → CCB · goal: low risk (FC, 6MWD, BNP) · only IV epoprostenol ↓ mortality · 2 left heart: most common · 3 lung / hypoxia: hypoxic vasoconstriction, COPD, ILD, CPFE · clue: low DLCO + low PaCO₂, symptoms > PFTs · no CCB · 4 CTEPH: V/Q scan, PEA (curative), BPA, riociguat · 5 multifactorial.",
        "he": "במדע: 5 קבוצות, ~1% · 1 PAH: נדיר, אידיופתי / תורשתי / תרופות / רקמת חיבור · ללא טיפול 34% ב-5 שנים · 3 מסלולים: פרוסטציקלין ↓, NO ↓, אנדותלין ↑ · פרוסטנואידים, סלקסיפאג · מעכבי PDE5, ריוציגואט · חוסמי אנדותלין · סוטטרספט · מבחן ריאקטיביות ← < 5% ← חוסמי סידן · מטרה: סיכון נמוך · רק אפופרוסטנול לווריד ↓ תמותה · 2 לב שמאל: הכי שכיח · 3 ריאה / היפוקסיה: CPFE · רמז: דיפוזיה ו-CO₂ נמוכים · בלי חוסמי סידן · 4 CTEPH: V/Q, אנדארטרקטומיה, בלון, ריוציגואט · 5 רב-גורמי.",
@@ -518,7 +518,7 @@
     {
      "n": 4,
      "title": "למה הגרון נסגר",
-     "dur": 154.8,
+     "dur": 190.0,
      "v": {
       "en": "clips/t1129/c04_en.mp4",
       "he": "clips/t1129/c04_he.mp4"
@@ -540,7 +540,7 @@
       },
       {
        "a": 37.35,
-       "b": 154.66,
+       "b": 189.86,
        "en": "IN SCIENCE: sleep: CO₂ drives breathing, ↓ upper airway tone (lowest in REM) · pharynx: no bone/cartilage, genioglossus · collapsible tube, Pcrit · short jaw, tongue, lateral fat, soft palate, tonsils (children), nose · obesity: neck fat, ↓ lung volume · only ~1/3 obese · −10% weight → AHI −26% · endotypes: weak muscles, low arousal threshold, high loop gain · events: hypoxemia → sympathetic → BP ↑ · arousals → sleepiness, insulin resistance · pressure swings → AF · ~1 billion · stroke / sudden death × 2 · crashes × 1.5–2.5 · ask about drowsy driving.",
        "he": "במדע: בשינה: CO₂ מנהל את הנשימה, ↓ טונוס (הכי נמוך ב-REM) · לוע בלי עצם וסחוס, גניוגלוסוס · צינור קריס, Pcrit · לסת, לשון, שומן, חך רך, שקדים, אף · השמנה: שומן בצוואר, ↓ נפח ריאה · רק ~שליש שמנים · −10% משקל ← AHI −26% · אנדוטיפים: שרירים חלשים, סף יקיצה נמוך, loop gain גבוה · היפוקסמיה ← סימפתטי ← לחץ דם · עוררויות ← ישנוניות · תנודות לחץ ← פרפור · שבץ ומוות פתאומי × 2 · תאונות × 1.5–2.5.",
        "sci": true
@@ -550,14 +550,14 @@
     {
      "n": 5,
      "title": "בדיקת שינה · AHI",
-     "dur": 164.3,
+     "dur": 204.7,
      "v": {
       "en": "clips/t1129/c05_en.mp4",
       "he": "clips/t1129/c05_he.mp4"
      },
      "cues": [
       {
-       "a": 0.17,
+       "a": 0.18,
        "b": 21.78,
        "en": "STOP-Bang (snoring, tired, observed, pressure, BMI > 35, age > 50, neck > 40, gender ♂) ≥ 3 = high risk · Epworth for sleepiness · PSG (lab, EEG) vs home study (no EEG) · flow = event? effort = obstructive or central? SpO₂ = price.",
        "he": "STOP-Bang ≥ 3 = סיכון · אפוורת לישנוניות · PSG במעבדה (EEG) מול בדיקה ביתית · זרימה = אירוע? מאמץ = חסימתי או מרכזי? סטורציה = המחיר.",
@@ -565,14 +565,14 @@
       },
       {
        "a": 22.13,
-       "b": 44.06,
+       "b": 44.03,
        "en": "Apnea: flow ↓ ≥ 90% for ≥ 10 s · obstructive = effort continues · central = no effort · mixed · hypopnea: flow ↓ ≥ 30% ≥ 10 s + SpO₂ ↓ ≥ 3% or arousal · AHI: 5–14 mild, 15–29 moderate, ≥ 30 severe.",
        "he": "אפנאה: ירידה ≥ 90% בזרימה ≥ 10 שניות · חסימתית = מאמץ נמשך · מרכזית = אין מאמץ · היפופנאה: ≥ 30% + ירידה ≥ 3% בסטורציה או עוררות · AHI: 5–14 קל, 15–29 בינוני, ≥ 30 קשה.",
        "sci": false
       },
       {
-       "a": 44.41,
-       "b": 164.16,
+       "a": 44.38,
+       "b": 204.53,
        "en": "IN SCIENCE: night: snoring, witnessed apneas, choking, nocturia · day: sleepiness, headaches · ~half not sleepy · women: insomnia, fatigue, mood · ask the partner · exam: BMI, neck, jaw, nose, Mallampati, tonsils, BP, HF · Epworth · STOP-Bang ≥ 3 (sensitive, not specific) · PSG = reference (EEG) · home study: no EEG, per recording hour · apnea ≥ 90% ≥ 10 s, no desat needed · obstructive / central / mixed · hypopnea ≥ 30% + 3% desat or arousal · OSA = AHI ≥ 5 + symptoms or ≥ 15 · 5–14 / 15–29 / ≥ 30 · hypoxic burden · night-to-night variability.",
        "he": "במדע: לילה: נחירות, הפסקות נשימה, חנק, השתנה לילית · יום: ישנוניות, כאב ראש · ~חצי לא ישנוניים · נשים: נדודי שינה, עייפות · לשאול את בן הזוג · בדיקה: BMI, צוואר, לסת, אף, מלמפטי, שקדים · אפוורת · STOP-Bang ≥ 3 · PSG = תקן (EEG) · ביתית: בלי EEG · אפנאה ≥ 90% ≥ 10 שניות · חסימתית / מרכזית / מעורבת · היפופנאה ≥ 30% + 3% · OSA = AHI ≥ 5 + תסמינים או ≥ 15 · 5–14 / 15–29 / ≥ 30.",
        "sci": true
@@ -582,14 +582,14 @@
     {
      "n": 6,
      "title": "דום נשימה מרכזי · OHS",
-     "dur": 181.9,
+     "dur": 209.3,
      "v": {
       "en": "clips/t1129/c06_en.mp4",
       "he": "clips/t1129/c06_he.mp4"
      },
      "cues": [
       {
-       "a": 0.18,
+       "a": 0.17,
        "b": 22.65,
        "en": "CSA: no effort · high loop gain · PaCO₂ falls below apnea threshold (only 3–5 mmHg) · Cheyne-Stokes in heart failure (~40%) · opioids: ataxic breathing · also AF, altitude · treat cause → CPAP → ASV.",
        "he": "CSA: אין מאמץ · loop gain גבוה · CO₂ יורד מתחת לסף (3–5 מ״מ) · צ'יין-סטוקס באי ספיקת לב (~40%) · אופיאטים: נשימה אטקסית · טיפול: סיבה ← CPAP ← ASV.",
@@ -604,7 +604,7 @@
       },
       {
        "a": 42.14,
-       "b": 181.68,
+       "b": 209.1,
        "en": "IN SCIENCE: CSA: no effort · central AHI ≥ 5, > 50% central · high loop gain · apnea threshold: PaCO₂ only 3–5 mmHg below usual · 1–5% general · ~40% HF (more if EF < 40%) · HF: CO₂ sensitivity ↑, long circulation, congestion → Cheyne-Stokes (crescendo-decrescendo) · opioids (ataxic), AF, altitude, ticagrelor · treat cause → CPAP → ASV · OHS: BMI ≥ 30 + PaCO₂ ≥ 45 awake · mechanics (↓FRC), ↓ drive (leptin), sleep breathing · 70–90% OSA · REM → night → day · ↑ HCO₃ = clue · often ICU · CPAP (OSA) or BiPAP (hypoventilation).",
        "he": "במדע: CSA: אין מאמץ · AHI מרכזי ≥ 5, > 50% מרכזיים · loop gain גבוה · סף אפנאה: רק 3–5 מ״מ מתחת לרגיל · 1–5% באוכלוסייה · ~40% באי ספיקת לב · רגישות ל-CO₂, זמן זרימה ארוך, גודש ← צ'יין-סטוקס · אופיאטים, פרפור, גובה, טיקגרלור · סיבה ← CPAP ← ASV · OHS: BMI ≥ 30 + PaCO₂ ≥ 45 בערות · מכניקה, ↓ דחף (לפטין), נשימה בשינה · 70–90% OSA · REM ← כל הלילה ← יום · ביקרבונט ↑ · טיפול נמרץ · CPAP או BiPAP.",
        "sci": true
@@ -614,14 +614,14 @@
     {
      "n": 7,
      "title": "טיפול ב-OSA",
-     "dur": 173.0,
+     "dur": 199.3,
      "v": {
       "en": "clips/t1129/c07_en.mp4",
       "he": "clips/t1129/c07_he.mp4"
      },
      "cues": [
       {
-       "a": 0.18,
+       "a": 0.17,
        "b": 15.25,
        "en": "CPAP: pressure 4–20 cmH₂O keeps the pharynx above Pcrit = 'pneumatic splint' · main problem: adherence (≥ 4 h/night, ideally 6–7) · auto-CPAP adjusts the pressure.",
        "he": "CPAP: לחץ 4–20 ס״מ מים מעל Pcrit = 'סד פנאומטי' · הבעיה: היענות (≥ 4 שעות, עדיף 6–7) · APAP מתאים את הלחץ.",
@@ -636,14 +636,14 @@
       },
       {
        "a": 40.14,
-       "b": 152.85,
+       "b": 179.17,
        "en": "IN SCIENCE: behavioral for all: weight, no alcohol / sedatives, positional · CPAP 4–20 cmH₂O > Pcrit = pneumatic splint + ↑ lung volume · APAP · adherence ≥ 4 h (6–7 ideal) · BP ↓ 2–4 mmHg (more if high AHI, sleepy, resistant HTN) · RCTs: no proven CV event prevention · ↑ sleepiness, QoL, driving · MAD · hypoglossal stimulation (STAR: AHI −68%) · surgery by site (DISE): nose, UPPP / tonsils, tongue base, MMA · children: tonsillectomy · tirzepatide (2024) · remote monitoring.",
        "he": "במדע: לכולם: משקל, בלי אלכוהול / מרגיעים, תנוחה · CPAP 4–20 ס״מ מים > Pcrit = סד פנאומטי · היענות ≥ 4 שעות · לחץ דם ↓ 2–4 מ״מ · לא הוכח שמונע אירועים לבביים · ↑ ישנוניות, איכות חיים, נהיגה · התקן ללסת · גירוי עצב ההיפוגלוסלי (−68%) · ניתוח לפי אתר (DISE): אף, UPPP, בסיס לשון, MMA · ילדים: כריתת שקדים · טירזפטייד (2024).",
        "sci": true
       },
       {
-       "a": 153.8,
-       "b": 171.0,
+       "a": 180.12,
+       "b": 197.32,
        "en": "PH: RHC, mPAP > 20 · PAWP ≤ 15 = pre · PVR > 2 · group 2 most common · CTEPH → PEA · OSA: flow / effort / SpO₂ · AHI 5 / 15 / 30 · CSA = no effort · OHS: PaCO₂ ≥ 45 · CPAP.",
        "he": "PH: צנתור, mPAP > 20 · טריז ≤ 15 = קדם · PVR > 2 · קבוצה 2 הכי שכיחה · CTEPH ← ניתוח · OSA: זרימה / מאמץ / סטורציה · AHI 5 / 15 / 30 · CSA = בלי מאמץ · OHS · CPAP.",
        "sci": false
