@@ -105,8 +105,8 @@
        "sci": false
       },
       {
-       "a": 39.11,
-       "b": 160.33,
+       "a": 39.1,
+       "b": 160.32,
        "en": "IN SCIENCE: PAO₂ = FiO₂ (PB − 47) − PaCO₂ / 0.8 · room air ≈ 150 − PaCO₂/0.8 · A–a = PAO₂ − PaO₂ · normal < 10–15, ↑ age · hypoventilation: normal gradient · ↑ gradient: V/Q, shunt, diffusion · V/Q: corrected by O₂ · shunt: flooded/collapsed alveoli (pneumonia, edema, ARDS, atelectasis, hemorrhage) · refractory to O₂ → PEEP recruitment · PE: high V/Q, dead space · slide case: PaO₂ 50, PaCO₂ 70 → PAO₂ ≈ 62, gradient ≈ 12 = hypoventilation.",
        "he": "במדע: PAO₂ = FiO₂ (PB − 47) − PaCO₂ / 0.8 · אוויר חדר ≈ 150 − PaCO₂/0.8 · מפל A–a = PAO₂ − PaO₂ · תקין < 10–15, עולה עם הגיל · היפוונטילציה: מפל תקין · מפל גבוה: V/Q, שאנט, דיפוזיה · V/Q: מתוקן בחמצן · שאנט: נאדיות מוצפות/קרוסות · לא מגיב לחמצן ← PEEP · תסחיף: V/Q גבוה, חלל מת · מקרה מהשקף: PaO₂ 50, PaCO₂ 70 ← PAO₂ ≈ 62, מפל ≈ 12 = היפוונטילציה.",
        "sci": true
@@ -148,7 +148,7 @@
     {
      "n": 5,
      "title": "המנשם · PEEP",
-     "dur": 199.7,
+     "dur": 214.1,
      "v": {
       "en": "clips/t1130/c05_en.mp4",
       "he": "clips/t1130/c05_he.mp4"
@@ -170,7 +170,7 @@
       },
       {
        "a": 37.6,
-       "b": 199.51,
+       "b": 213.92,
        "en": "IN SCIENCE: spontaneous: pleural −2 → −7 cmH₂O · iron lung (negative), positive pressure 1955 · expiration passive · aims: O₂, CO₂, ↓ work · supportive · volume control: P varies · pressure control: V varies · compliance = ΔV/ΔP · PEEP: ↑FRC, recruits, no open-close, ↑V/Q, ↓ shunt, safer FiO₂ · peak = resistance + compliance · plateau = compliance · gap > 10–15 = resistance · auto-PEEP: asthma, COPD · ↓ venous return / CO, ↓ LV afterload · VILI: volutrauma (worst), barotrauma, atelectrauma, O₂ toxicity · VAP · daily SBT: P/F > 200, PEEP ≤ 5.",
        "he": "במדע: ספונטני: פלאורלי −2 ← −7 · ריאת ברזל (שלילי), לחץ חיובי 1955 · נשיפה סבילה · מטרות: חמצן, CO₂, ↓ עבודה · תומך · בקרת נפח: הלחץ משתנה · בקרת לחץ: הנפח משתנה · היענות = ΔV/ΔP · PEEP: ↑FRC, פותח נאדיות, ↑V/Q, ↓ שאנט, FiO₂ בטוח · שיא = התנגדות + היענות · פלטו = היענות · פער > 10–15 = התנגדות · auto-PEEP: אסתמה, COPD · ↓ החזר ורידי, ↓ עומס בתר שמאלי · VILI: וולוטראומה (הכי מזיק), ברוטראומה, אטלקטוטראומה, רעילות חמצן · VAP · ניסיון נשימה יומי: P/F > 200, PEEP ≤ 5.",
        "sci": true
@@ -180,7 +180,7 @@
     {
      "n": 6,
      "title": "ARDS",
-     "dur": 230.7,
+     "dur": 305.7,
      "v": {
       "en": "clips/t1130/c06_en.mp4",
       "he": "clips/t1130/c06_he.mp4"
@@ -195,21 +195,21 @@
       },
       {
        "a": 17.81,
-       "b": 38.8,
+       "b": 38.83,
        "en": "Berlin: ≤ 1 week, bilateral opacities, not cardiac, P/F ≤ 300 on PEEP ≥ 5 · mild 200–300, moderate 100–200, severe ≤ 100 · VT 6 mL/kg PBW, plateau ≤ 30, PEEP, permissive hypercapnia · prone (P/F < 150) · conservative fluids · NMB · ECMO.",
        "he": "ברלין: ≤ שבוע, תסנינים דו-צדדיים, לא לבבי, P/F ≤ 300 עם PEEP ≥ 5 · קל 200–300, בינוני 100–200, קשה ≤ 100 · 6 מ״ל/ק״ג, פלטו ≤ 30, PEEP, היפרקפניה מתירנית · שכיבה על הבטן (P/F < 150) · נוזלים מוגבלים · משתקים · ECMO.",
        "sci": false
       },
       {
-       "a": 39.15,
-       "b": 204.2,
+       "a": 39.18,
+       "b": 279.2,
        "en": "IN SCIENCE: ARDS = acute diffuse inflammatory injury, non-cardiogenic edema · syndrome · ~10% ICU, mortality 30–40% · direct: pneumonia, aspiration · indirect: sepsis (40–60%), trauma/transfusion, pancreatitis, COVID · permeable barrier, protein-rich edema, hyaline membranes, neutrophils · exudative 0–7 d (shunt) · proliferative 7–14 (type II, surfactant) · fibrotic ≥ 3–4 w · Berlin: ≤ 1 w, bilateral, not cardiac, P/F ≤ 300 on PEEP ≥ 5 · mild 200–300, moderate 100–200, severe ≤ 100 · PaO₂ 90 / FiO₂ 0.6 = 150 = moderate · cardiogenic: JVP, S3, cardiomegaly, bat wing, BNP, echo · wedge normal in ARDS · treat cause · ARDSNet: 6 vs 12 mL/kg → 31 vs ~40% · plateau ≤ 30 · PEEP · permissive hypercapnia · dry · prone (P/F < 150) · NMB · ECMO.",
        "he": "במדע: ARDS = פגיעה דלקתית מפושטת, בצקת לא-קרדיוגנית · תסמונת · ~10% מטיפול נמרץ, תמותה 30–40% · ישיר: דלקת ריאות, אספירציה · עקיף: אלח דם (40–60%), טראומה/עירויים, דלקת לבלב, קורונה · מחסום חדיר, בצקת עשירה בחלבון, ממברנות היאליניות · אקסודטיבי 0–7 ימים · פרוליפרטיבי 7–14 · פיברוטי ≥ 3–4 שבועות · ברלין: ≤ שבוע, דו-צדדי, לא לבבי, P/F ≤ 300 עם PEEP ≥ 5 · קל 200–300, בינוני 100–200, קשה ≤ 100 · 90 / 0.6 = 150 = בינוני · קרדיוגני: JVP, S3, לב מוגדל, כנפי עטלף, BNP, אקו · לחץ טריז תקין ב-ARDS · ARDSNet: 6 מול 12 ← 31% מול ~40% · פלטו ≤ 30 · PEEP · היפרקפניה מתירנית · יבש · בטן (P/F < 150) · משתקים · ECMO.",
        "sci": true
       },
       {
-       "a": 205.15,
-       "b": 228.69,
+       "a": 280.15,
+       "b": 303.68,
        "en": "Type I ↓O₂ · Type II ↑CO₂ · A–a gradient · shunt → PEEP · CO: SpO₂ lies · ARDS: acute, bilateral, not cardiac, 6 mL/kg.",
        "he": "סוג I ↓חמצן · סוג II ↑CO₂ · מפל A–a · שאנט ← PEEP · CO: הסטורציה משקרת · ARDS: חריף, דו-צדדי, לא לבבי, 6 מ״ל/ק״ג.",
        "sci": false
